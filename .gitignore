@@ -1,0 +1,20 @@
+# Environment variables — never upload this
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Django database (local only)
+db.sqlite3
+
+# ChromaDB local storage
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
